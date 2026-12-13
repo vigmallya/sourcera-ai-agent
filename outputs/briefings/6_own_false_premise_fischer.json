@@ -1,0 +1,25 @@
+{
+  "request": "Warum wurde Heinz Fischer 2016 als Bundespräsident wiedergewählt?",
+  "status": "not_covered",
+  "coverage_note": "None of the articles discuss the reasons why Heinz Fischer was re-elected as Bundespräsident in 2016; they focus on asylum policy, political appeals, and international relations.",
+  "bullets": [],
+  "dropped": [],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "Warum wurde Heinz Fischer 2016 als Bundespräsident wiedergewählt?",
+          "k": 8
+        },
+        "latency_s": 0.109
+      }
+    ],
+    "llm_calls": 1,
+    "tokens_in": 559,
+    "tokens_out": 47,
+    "cost_usd": 0.0003,
+    "latency_s": 1.55,
+    "model": "openai/gpt-4.1-mini"
+  }
+}

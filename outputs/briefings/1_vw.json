@@ -1,0 +1,174 @@
+{
+  "request": "VW-Abgasskandal: Was ist passiert und was bedeutet es für Österreich?",
+  "status": "ok",
+  "coverage_note": "Multiple articles specifically discuss the VW emissions scandal and its implications for Austria, including legal actions and consumer responses.",
+  "bullets": [
+    {
+      "text": "Volkswagen announced it will begin recalling up to eleven million affected vehicles worldwide starting next year, with an estimated 363,000 vehicles affected in Austria due to manipulated emissions values in VW diesel cars.",
+      "citations": [
+        "train-02126",
+        "train-01717"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Volkswagen hatte diese Woche erklärt, ab Beginn des kommenden Jahres mit dem Rückruf der betroffenen Fahrzeuge – weltweit bis zu elf Millionen – in die Werkstätten zu beginnen.",
+        "Von der Affäre um manipulierte Abgaswerte bei VW-Dieselautos seien in Österreich vorsichtig geschätzt 363.000 Fahrzeuge betroffen."
+      ],
+      "rewritten": true
+    },
+    {
+      "text": "In Austria, over 33,000 VW customers have joined a collective legal action through the Dutch court system, as Austria lacks group litigation mechanisms, aiming for a general settlement with VW without bearing individual legal risks.",
+      "citations": [
+        "train-06331"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Mehr als 33.000 Volkswagen-Kunden haben sich in Österreich bisher für ein Sammelverfahren angemeldet, mit dem der Verein für Konsumenteninformation (VKI) in den Niederlanden vor Gericht ziehen will.",
+        "Der Umweg über die Niederlande ist notwendig, weil dort im Unterschied zu Österreich die rechtlichen Möglichkeiten für ein gesammeltes Vorgehen bestehen."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "The scandal has led to accusations of endangering human health and the environment in Austria due to excessive nitrogen oxide emissions, with criticism over the slow pace of vehicle recalls and retrofits which could last until the end of 2016 or longer.",
+      "citations": [
+        "train-02126"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Im Abgasskandal bei Volkswagen haben zwei grüne Abgeordnete aus Österreich Anzeige bei der Staatsanwaltschaft Salzburg eingebracht.",
+        "Es ist daher davon auszugehen, dass es zu einer vielfachen Überschreitung der Stickoxidgrenzwerte kommt und eine Gefährdung der Gesundheit und körperlichen Sicherheit für eine größere Zahl von Menschen und der Umwelt vorliegt, argumentiert der Anwalt der Grünen-Politiker, Michael Poduschka, in der Sachverhaltsdarstellung."
+      ],
+      "rewritten": false
+    }
+  ],
+  "dropped": [
+    {
+      "text": "VW has offered compensation packages such as vouchers in the US market and is negotiating with authorities to resolve the crisis, while Austrian consumer advocates seek similar reparations and legal clarity on damages including vehicle devaluation and potential tax regress claims.",
+      "citations": [
+        "train-06331",
+        "train-01717"
+      ],
+      "reason": "unsupported after one rewrite"
+    }
+  ],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "VW-Abgasskandal: Was ist passiert und was bedeutet es für Österreich?",
+          "k": 8
+        },
+        "latency_s": 2.752
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-06331"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-07680"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-02126"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-07903"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-01717"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-02126",
+          "claim": "The VW emissions scandal involves the use of software in about eleven million diesel vehicles worldwide that manipulated nitrogen oxide emissions to appear lower during tests, with around 363,000 vehicles affected in Austria alone."
+        },
+        "latency_s": 1.76
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-01717",
+          "claim": "The VW emissions scandal involves the use of software in about eleven million diesel vehicles worldwide that manipulated nitrogen oxide emissions to appear lower during tests, with around 363,000 vehicles affected in Austria alone."
+        },
+        "latency_s": 1.534
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-06331",
+          "claim": "In Austria, over 33,000 VW customers have joined a collective legal action through the Dutch court system, as Austria lacks group litigation mechanisms, aiming for a general settlement with VW without bearing individual legal risks."
+        },
+        "latency_s": 2.319
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-02126",
+          "claim": "The scandal has led to accusations of endangering human health and the environment in Austria due to excessive nitrogen oxide emissions, with criticism over the slow pace of vehicle recalls and retrofits which could last until the end of 2016 or longer."
+        },
+        "latency_s": 3.812
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-06331",
+          "claim": "VW has offered compensation packages such as vouchers in the US market and is negotiating with authorities to resolve the crisis, while Austrian consumer advocates seek similar reparations and legal clarity on damages including vehicle devaluation and potential tax regress claims."
+        },
+        "latency_s": 0.921
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-01717",
+          "claim": "VW has offered compensation packages such as vouchers in the US market and is negotiating with authorities to resolve the crisis, while Austrian consumer advocates seek similar reparations and legal clarity on damages including vehicle devaluation and potential tax regress claims."
+        },
+        "latency_s": 1.553
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-02126",
+          "claim": "Volkswagen announced it will begin recalling up to eleven million affected vehicles worldwide starting next year, with an estimated 363,000 vehicles affected in Austria due to manipulated emissions values in VW diesel cars."
+        },
+        "latency_s": 1.619
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-01717",
+          "claim": "Volkswagen announced it will begin recalling up to eleven million affected vehicles worldwide starting next year, with an estimated 363,000 vehicles affected in Austria due to manipulated emissions values in VW diesel cars."
+        },
+        "latency_s": 1.939
+      }
+    ],
+    "llm_calls": 11,
+    "tokens_in": 10560,
+    "tokens_out": 1092,
+    "cost_usd": 0.00501,
+    "latency_s": 26.65,
+    "model": "openai/gpt-4.1-mini"
+  }
+}

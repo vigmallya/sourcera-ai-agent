@@ -1,0 +1,25 @@
+{
+  "request": "Wie hat ChatGPT die Arbeit in Redaktionen verändert?",
+  "status": "not_covered",
+  "coverage_note": "None of the articles mention ChatGPT or discuss changes in newsroom work related to it.",
+  "bullets": [],
+  "dropped": [],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "Wie hat ChatGPT die Arbeit in Redaktionen verändert?",
+          "k": 8
+        },
+        "latency_s": 0.143
+      }
+    ],
+    "llm_calls": 1,
+    "tokens_in": 553,
+    "tokens_out": 29,
+    "cost_usd": 0.00027,
+    "latency_s": 1.45,
+    "model": "openai/gpt-4.1-mini"
+  }
+}

@@ -7,6 +7,7 @@ from src.fact_checker import check_claim
 from src.llm_client import MODEL, chat
 from src.retrieval import get_article, search_archive
 from src.schemas import Briefing, Bullet, DroppedBullet, Trace
+from langgraph.graph import END, StateGraph
 
 MAX_LLM_CALLS = 20      # hard limits per briefing
 MAX_COST_USD = 0.10
@@ -210,3 +211,42 @@ def finalize(state: State) -> dict:
                     latency_s=round(time.time() - trace["start"], 2), model=MODEL),
     )
     return {"briefing": briefing.model_dump()}
+
+
+#connecting the nodes into a graph
+
+RECURSION_LIMIT = 25   # rule 4: LangGraph's own cap on node steps
+
+
+def after_gate(state: State) -> str:
+    return "finalize" if state["coverage"]["status"] == "none" else "draft"
+
+
+def after_verify(state: State) -> str:
+    needs_rewrite = any(b["label"] == "unsupported" and not b["rewritten"] for b in state["bullets"])
+    return "rewrite" if needs_rewrite and not over_budget(state["trace"]) else "finalize"
+
+
+def build_graph():
+    g = StateGraph(State)
+    for name, fn in [("search", search), ("coverage_gate", coverage_gate), ("draft", draft),
+                     ("verify", verify), ("rewrite", rewrite), ("finalize", finalize)]:
+        g.add_node(name, fn)
+    g.set_entry_point("search")
+    g.add_edge("search", "coverage_gate")
+    g.add_conditional_edges("coverage_gate", after_gate, {"draft": "draft", "finalize": "finalize"})
+    g.add_edge("draft", "verify")
+    g.add_conditional_edges("verify", after_verify, {"rewrite": "rewrite", "finalize": "finalize"})
+    g.add_edge("rewrite", "verify")
+    g.add_edge("finalize", END)
+    return g.compile()
+
+
+GRAPH = build_graph()
+
+
+def run_briefing(request: str) -> dict:
+    """Runs the agent on one request and returns the validated briefing as a dict."""
+    state = GRAPH.invoke({"request": request, "trace": new_trace(), "dropped": []},
+                         config={"recursion_limit": RECURSION_LIMIT})
+    return state["briefing"]

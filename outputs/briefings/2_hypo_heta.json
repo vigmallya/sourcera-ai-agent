@@ -1,0 +1,144 @@
+{
+  "request": "Hypo Alpe Adria und Heta: Wie ist der Stand der Abwicklung?",
+  "status": "ok",
+  "coverage_note": "One article discusses the Hypo Alpe Adria debt cut and Heta's losses, indicating some coverage of the winding-up status, but only one result is clearly about the specific subject.",
+  "bullets": [
+    {
+      "text": "The Hypo Alpe Adria now exists only as the state-run wind-down company Heta, which is in the process of liquidating assets under the supervision of the Financial Market Authority (FMA).",
+      "citations": [
+        "train-06631"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Selbige existiert inzwischen nur noch als staatliche Abbaugesellschaft Heta und geht unter den Fittichen der Abwickler von der FMA ihrem Ende entgegen. Ihr Vermögen wird versilbert,"
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "The Constitutional Court ruled the total debt haircut on subordinated bonds and shareholder loans of BayernLB in the Hypo Alpe Adria restructuring as unconstitutional, causing a new loss for Heta and worsening the financial situation for Carinthia. ",
+      "citations": [
+        "train-01632"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Mit der Aufhebung des vor einem Jahr gesetzlich durchgeführten Total-Schuldenschnitts der Hypo Alpe Adria auf Nachranganleihen sowie Gesellschafterdarlehen der BayernLB hat der Verfassungsgerichtshof (VfGH) Regierung und Heta einen schweren Schlag versetzt.",
+        "Der Verschneider wirkt sich unmittelbar in der Bilanz der Hypo-Nachfolgerin Heta Asset Resolution aus, verschlechtert die Lage für Kärnten und droht neue Budgetlöcher aufzureißen."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "Carinthia still guarantees bonds of the former Hypo Alpe Adria bank amounting to around 10 billion euros, and Moody's downgraded Carinthia's credit rating due to risks related to Heta's wind-down and legal uncertainties around the repayment moratorium. ",
+      "citations": [
+        "train-02306"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Das Bundesland Kärnten haftet noch für Anleihen der ehemaligen Hypo Alpe Adria Bank im Umfang von rund zehn Milliarden Euro.",
+        "Die Abstufung Kärntens sei im Zusammenhang mit der Abwicklung der Hypo-Abbaugesellschaft Heta und entsprechenden finanziellen Risiken erfolgt."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "The BayernLB reached a settlement to repay 1.23 billion euros of old debts from Hypo Alpe Adria to the Bavarian state bank, with repayments ongoing and expected to complete earlier than EU requirements. ",
+      "citations": [
+        "train-00035"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Die geplante Milliardenüberweisung hängt mit dem Vergleich zusammen, auf den sich Bayern und Österreich im vergangenen Jahr nach einem jahrelangen Streit um BayernLB-Kredite in der ehemaligen Tochter Hypo Alpe-Adria (jetzt Heta) geeinigt haben.",
+        "Die Österreicher zahlen 1,23 Milliarden Euro ausstehender Altschulden der früheren Kärntner Tochterbank Hypo Alpe Adria an die BayernLB zurück."
+      ],
+      "rewritten": false
+    }
+  ],
+  "dropped": [],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "Hypo Alpe Adria und Heta: Wie ist der Stand der Abwicklung?",
+          "k": 8
+        },
+        "latency_s": 0.155
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-02306"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-06631"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-00035"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-01632"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-05642"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-06631",
+          "claim": "The Hypo Alpe Adria now exists only as the state-run wind-down company Heta, which is in the process of liquidating assets under the supervision of the Financial Market Authority (FMA)."
+        },
+        "latency_s": 1.3
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-01632",
+          "claim": "The Constitutional Court ruled the total debt haircut on subordinated bonds and shareholder loans of BayernLB in the Hypo Alpe Adria restructuring as unconstitutional, causing a new loss for Heta and worsening the financial situation for Carinthia. "
+        },
+        "latency_s": 2.424
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-02306",
+          "claim": "Carinthia still guarantees bonds of the former Hypo Alpe Adria bank amounting to around 10 billion euros, and Moody's downgraded Carinthia's credit rating due to risks related to Heta's wind-down and legal uncertainties around the repayment moratorium. "
+        },
+        "latency_s": 2.41
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-00035",
+          "claim": "The BayernLB reached a settlement to repay 1.23 billion euros of old debts from Hypo Alpe Adria to the Bavarian state bank, with repayments ongoing and expected to complete earlier than EU requirements. "
+        },
+        "latency_s": 2.764
+      }
+    ],
+    "llm_calls": 6,
+    "tokens_in": 7578,
+    "tokens_out": 731,
+    "cost_usd": 0.0042,
+    "latency_s": 15.23,
+    "model": "openai/gpt-4.1-mini"
+  }
+}

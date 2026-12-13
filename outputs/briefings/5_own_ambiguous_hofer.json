@@ -1,0 +1,144 @@
+{
+  "request": "Was gibt es Neues bei Hofer?",
+  "status": "ok",
+  "coverage_note": "Several articles mention Norbert Hofer in the context of FPÖ and election campaigns, but none provide new information specifically about Hofer himself.",
+  "bullets": [
+    {
+      "text": "Norbert Hofer is the FPÖ's presidential candidate, presented as a 'voice of reason' with new campaign posters emphasizing direct democracy and criticizing his opponent Alexander Van der Bellen.",
+      "citations": [
+        "test-00899"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Die FPÖ plakatiert ihren Präsidentschaftskandidaten Norbert Hofer im Stichwahlkampf als Stimme der Vernunft.",
+        "Neu vorgestellt wurden am Freitag zwei Plakate. Beide zeigen Hofer vor einer rot-weiß-roten Fahne, daneben die Slogans Stimme der Vernunft – Einer mitten im Leben und Das Recht geht vom Volk aus – Ein neues Amtsverständnis."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "Hofer strongly criticizes the current government’s handling of the refugee crisis and calls for doubling the military budget to ensure a capable defense force.",
+      "citations": [
+        "test-00749"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Wenn man sich das Vorgehen der Regierung in den letzten Monaten anschaut, lässt sich zumindest eines sagen: Dass Faymann kein Staatsfreund ist – so würde ich es ausdrücken. Es wäre in der Flüchtlingskrise notwendig, die Verfassung und die Gesetze einzuhalten: Menschen unregistriert über die Grenze zu lassen, weder Schengen noch Dublin einzuhalten – das ist es, was mich massiv stört. Wir schaffen das nicht. Auch dass wir das Bundesheer über Jahre finanziell ausgehungert haben, ist ein klarer Verfassungsbruch. Das Budget müsste verdoppelt werden, von derzeit 0,5 auf ein Prozent der Wirtschaftsleistung, damit wir ein verteidigungsfähiges Militär haben."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "During the FPÖ campaign launch, Hofer attacked Van der Bellen and other political opponents, emphasizing opposition to a 'green dictatorship' and focusing on immigration issues.",
+      "citations": [
+        "train-03016"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Nach einigen Aufwärmrunden mit dem FPÖ-Leibthema Flüchtlinge und Ausländer und Warnungen vor einer Invasion von Muslimen richtet Hofer seine Attacken speziell auf Alexander Van der Bellen, der in allen Umfragen deutlich vorne liegt.",
+        "Hofer schnauzt: Wir brauchen keine grüne Diktatur, keinen grünen Austrofaschismus."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "After narrowly losing the presidential runoff, Hofer stressed that the FPÖ is not a right-wing extremist party and plans to remain active in politics, possibly seeking a ministerial role.",
+      "citations": [
+        "train-01681"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Das Wichtigste zuerst: Die FPÖ ist keine rechtsextreme Partei. Das wollte der knapp gescheiterte blaue Präsidentschaftskandidat Norbert Hofer den zahlreichen internationalen Medienvertretern zwei Tage nach der Stichwahl noch mit auf den Weg geben.",
+        "Vorerst bleibt Hofer Dritter Nationalratspräsident und Vizeparteichef, schließt aber nicht aus, sich für ein Ministeramt zu interessieren."
+      ],
+      "rewritten": false
+    }
+  ],
+  "dropped": [],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "Was gibt es Neues bei Hofer?",
+          "k": 8
+        },
+        "latency_s": 0.043
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "test-00749"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "test-00899"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-03016"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-01681"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-08319"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "test-00899",
+          "claim": "Norbert Hofer is the FPÖ's presidential candidate, presented as a 'voice of reason' with new campaign posters emphasizing direct democracy and criticizing his opponent Alexander Van der Bellen."
+        },
+        "latency_s": 2.94
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "test-00749",
+          "claim": "Hofer strongly criticizes the current government’s handling of the refugee crisis and calls for doubling the military budget to ensure a capable defense force."
+        },
+        "latency_s": 3.328
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-03016",
+          "claim": "During the FPÖ campaign launch, Hofer attacked Van der Bellen and other political opponents, emphasizing opposition to a 'green dictatorship' and focusing on immigration issues."
+        },
+        "latency_s": 2.781
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-01681",
+          "claim": "After narrowly losing the presidential runoff, Hofer stressed that the FPÖ is not a right-wing extremist party and plans to remain active in politics, possibly seeking a ministerial role."
+        },
+        "latency_s": 2.143
+      }
+    ],
+    "llm_calls": 6,
+    "tokens_in": 7554,
+    "tokens_out": 760,
+    "cost_usd": 0.00424,
+    "latency_s": 17.55,
+    "model": "openai/gpt-4.1-mini"
+  }
+}

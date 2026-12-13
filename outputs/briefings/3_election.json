@@ -1,0 +1,163 @@
+{
+  "request": "Bundespräsidentenwahl: Wer sind die Kandidaten und wie verlief die Wahl?",
+  "status": "ok",
+  "coverage_note": "Multiple articles discuss the candidates and the progress of the Bundespräsidentenwahl, including details about candidates, election rounds, and voting scenarios.",
+  "bullets": [
+    {
+      "text": "The Bundespräsidentenwahl 2016 featured at least five candidates, making ten potential TV duels unlikely and complicating media coverage plans by broadcasters like ORF, ATV, and Puls 4.",
+      "citations": [
+        "train-05333"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Nachdem aller Voraussicht nach erstmals seit 1998 wieder mindestens fünf Kandidaten im Rennen sind, bringen sich hinter den Kulissen auch die TV-Sender in Stellung. Wobei die Vielzahl der Bewerber Einzelduelle im Fernsehen unwahrscheinlicher macht, bei fünf Kandidaten wären es nämlich bereits zehn Duelle.",
+        "Momentan gebe es keine Präferenz, ob man eher Einzelduelle oder eine gemeinsame Elefantenrunde aller Kandidaten ausstrahlen werde."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "The main candidates included Alexander Van der Bellen (Green Party), Norbert Hofer (FPÖ), Rudolf Hundstorfer (SPÖ), Irmgard Griss (independent), Andreas Khol (ÖVP), and Richard Lugner (independent).",
+      "citations": [
+        "train-04022",
+        "train-05333"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Der grüne Kandidat kommt hier auf 26 Prozent. Mit Respektabstand folgen annähernd gleichauf Hofer mit 22, die unabhängige Irmgard Griss mit 20 und Hundstorfer mit 19 Prozent. Deutlich dahinter liegt ÖVP-Kandidat Andreas Khol mit nur zehn Prozent.",
+        "Baumeister Richard Lugner, der es als sechster auf den Stimmzettel geschafft hat, wurde in dieser Untersuchung noch nicht abgefragt."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "Polls showed varying leads: OGM placed Van der Bellen ahead with 26%, while Imas had Hofer and Hundstorfer tied for first and Van der Bellen third.",
+      "citations": [
+        "train-04022"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "Diesen Trend bestätigt auch die OGM-Umfrage, die am Donnerstag in der Presse veröffentlicht wurde. Der grüne Kandidat kommt hier auf 26 Prozent. Mit Respektabstand folgen annähernd gleichauf Hofer mit 22, die unabhängige Irmgard Griss mit 20 und Hundstorfer mit 19 Prozent.",
+        "Entgegen dem Trend der bisherigen Umfragen liegen hier Hofer und Hundstorfer mit je 21 Prozent gleichauf an der Spitze. Van der Bellen kommt in dieser Untersuchung mit 19 Prozent nur auf Platz drei."
+      ],
+      "rewritten": false
+    },
+    {
+      "text": "After the first round, Van der Bellen and Hofer advanced to the runoff, with campaigns continuing immediately and strategic voter targeting crucial for the second round.",
+      "citations": [
+        "train-07287",
+        "train-02625"
+      ],
+      "label": "supported",
+      "confidence": 1.0,
+      "evidence": [
+        "13,8 Prozentpunkte trennten Alexander Van der Bellen und Norbert Hofer im ersten Wahlgang zur Bundespräsidentenwahl.",
+        "Seitdem überschlagen sich die Kommentare, wer welche Wählerguppen für sich gewinnen muss, um im zweiten Wahlgang die 50-Prozent-Hürde zu überspringen."
+      ],
+      "rewritten": false
+    }
+  ],
+  "dropped": [],
+  "trace": {
+    "tool_calls": [
+      {
+        "tool": "search_archive",
+        "args": {
+          "query": "Bundespräsidentenwahl: Wer sind die Kandidaten und wie verlief die Wahl?",
+          "k": 8
+        },
+        "latency_s": 0.133
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-05333"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-07287"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "test-00984"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-02625"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "get_article",
+        "args": {
+          "id": "train-04022"
+        },
+        "latency_s": 0.0
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-05333",
+          "claim": "The Bundespräsidentenwahl 2016 featured at least five candidates, making ten potential TV duels unlikely and complicating media coverage plans by broadcasters like ORF, ATV, and Puls 4."
+        },
+        "latency_s": 2.746
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-04022",
+          "claim": "The main candidates included Alexander Van der Bellen (Green Party), Norbert Hofer (FPÖ), Rudolf Hundstorfer (SPÖ), Irmgard Griss (independent), Andreas Khol (ÖVP), and Richard Lugner (independent)."
+        },
+        "latency_s": 2.612
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-05333",
+          "claim": "The main candidates included Alexander Van der Bellen (Green Party), Norbert Hofer (FPÖ), Rudolf Hundstorfer (SPÖ), Irmgard Griss (independent), Andreas Khol (ÖVP), and Richard Lugner (independent)."
+        },
+        "latency_s": 0.863
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-04022",
+          "claim": "Polls showed varying leads: OGM placed Van der Bellen ahead with 26%, while Imas had Hofer and Hundstorfer tied for first and Van der Bellen third."
+        },
+        "latency_s": 2.634
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-07287",
+          "claim": "After the first round, Van der Bellen and Hofer advanced to the runoff, with campaigns continuing immediately and strategic voter targeting crucial for the second round."
+        },
+        "latency_s": 2.233
+      },
+      {
+        "tool": "check_claim",
+        "args": {
+          "doc": "train-02625",
+          "claim": "After the first round, Van der Bellen and Hofer advanced to the runoff, with campaigns continuing immediately and strategic voter targeting crucial for the second round."
+        },
+        "latency_s": 1.471
+      }
+    ],
+    "llm_calls": 8,
+    "tokens_in": 7686,
+    "tokens_out": 824,
+    "cost_usd": 0.00439,
+    "latency_s": 18.75,
+    "model": "openai/gpt-4.1-mini"
+  }
+}
