@@ -1,6 +1,4 @@
-# Sourcera take-home: topic routing + briefing agent
-
-**My understanding of the problem** (click for the interactive board):
+# Sourcera AI Agent: topic routing + briefing agent
 
 [![Problem diagram](docs/problem-diagram.png)](https://www.tldraw.com/f/NC27SWCSjH7FOzKQF_AnP?d=v-359.688.2932.1639.page)
 
