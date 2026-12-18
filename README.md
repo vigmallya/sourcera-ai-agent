@@ -1,6 +1,7 @@
 # Sourcera AI Agent: topic routing + briefing agent
 
-[![Problem diagram](docs/problem-diagram.png)](https://www.tldraw.com/f/NC27SWCSjH7FOzKQF_AnP?d=v-359.688.2932.1639.page)
+[![Problem diagram](docs/problem-diagram.png)](https://https://www.tldraw.com/f/NC27SWCSjH7FOzKQF_AnP?d=v-359.539.2932.1937.page)
+
 
 ## Run
 ```bash
